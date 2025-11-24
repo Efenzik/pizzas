@@ -1,0 +1,26 @@
+<ul class="pizza-box__list">
+  {{#each this}}
+    <li class="pizza-box__item">
+      <article class="pizza-card">
+        <div class="pizza-card__photo">
+          <img src="{{image}}" alt="*{{name}}* фото" />
+        </div>
+
+        <div class="pizza-card__info">
+          <h3 class="pizza-card__title">{{name}}</h3>
+          <p class="pizza-card__price">{{price}} грн</p>
+
+          <ul class="pizza-card__ingredients">
+            {{#each ingredients}}
+              <li class="pizza-card__ingredient">{{this}}</li>
+            {{/each}}
+          </ul>
+          <div class="pizza-card__buttons">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">Delete</button>
+          </div>
+        </div>
+      </article>
+    </li>
+  {{/each}}
+</ul>

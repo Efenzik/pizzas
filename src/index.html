@@ -7,6 +7,61 @@
     <link rel="stylesheet" href="./style/index.css" />
   </head>
   <body>
+    <div class="container">
+      <header class="header">
+        <a href="./index.html">Pizza Admin Panel</a>
+      </header>
+      <main class="main">
+        <div class="functional__menu">
+          <ul class="func-menu__list">
+            <li class="func-menu__item"><button class="btn">Pizzas</button></li>
+            <li class="func-menu__item">
+              <button class="btn">Setting</button>
+            </li>
+          </ul>
+        </div>
+        <div class="pizza">
+          <ul class="pizza-control">
+            <li class="pizza-control__item">
+              <button class="btn" dataRefreshBtn>Refresh</button>
+            </li>
+            <li class="pizza-control__item">
+              <button class="btn">New Pizza</button>
+            </li>
+          </ul>
+          <div class="pizza-box" data-pizza></div>
+        </div>
+      </main>
+      <footer class="footer"></footer>
+    </div>
+    <div class="form-container">
+      <form data-CreatePizzaForm action="" class="create-form">
+        <input
+          name="pizzaName"
+          type="text"
+          class="create-form__name"
+          placeholder="Ім'я"
+        />
+        <input
+          name="pizzaPrice"
+          type="number"
+          class="create-form__price"
+          placeholder="Ціна"
+        /><input
+          name="pizzaIngredients"
+          type="text"
+          class="create-form__ingredients"
+          placeholder="Інградіенти через кому"
+        /><input
+          name="pizzaImage"
+          type="url"
+          class="create-form__image"
+          placeholder="URL FOR PHOTO!!!"
+        />
+
+        <button class="create-form__button" type="submit">Додати</button>
+      </form>
+    </div>
     <script type="module" src="./index.js"></script>
   </body>
 </html>
